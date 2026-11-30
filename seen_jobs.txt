@@ -5438,3 +5438,5 @@ Platform Engineering Internship - MBA required-Lionchase North America
 Angular Developer - Intern-Soch, Inc
 Intern, XR Team (Winter/Spring 2027)-Rivet Industries
 Software Engineer Intern-BarkReply
+Software Dev Intern-Windpop, LLC
+Research Scientist Intern, PyTorch On-Device (PhD)-Meta
