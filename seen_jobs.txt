@@ -5475,3 +5475,6 @@ Intern, Software Engineering-Dairyland Power Cooperative
 JAARS Information and Digital Technologies Intern - Summer 2027-JAARS, Inc.
 Software Engineering Intern (AI & FinTech)-Unlok
 AWS Developer Intern-Signet Jewelers
+Software Development Intern-RaceTrac
+AI & Software Engineering Intern-Legalyti
+Information Technology - Application Development Internship (hybrid)-TruStage
