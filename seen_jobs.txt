@@ -5631,3 +5631,6 @@ Internship - ATC Software-Alstom
 Software Engineering Intern – Front-End & UI/UX Design-Oakwood PMS
 Software Engineer (Intern, 8 months)-Pomo
 Summer 2027 - Application Developer Intern-Kenworth Truck Co.
+Website Development Intern/Volunter (Unpaid)-A Better Way PAC
+INTERNSHIP: SOLIDWORKS Tools And Automation-Dassault Systèmes
+GPU Compiler Engineering Intern-Intel
