@@ -5846,3 +5846,7 @@ RFID Software Developer - Undergraduate Student-Los Alamos National Laboratory
 Strategic Student Program: Software Development Intern (Summer 2027, EDA)-Siemens EDA (Siemens Digital Industries Software)
 Strategic Student Program: Software & Quality Assurance Intern (Summer 2027, EBS)-Siemens EDA (Siemens Digital Industries Software)
 Summer 2027: GPU-Accelerated Design Analysis & Verification Intern-Synopsys Inc
+Firmware and Software Test Intern-StructaLink Group
+Firmware Engineer Co-op-Beckman Coulter Life Sciences
+Front End Developer \- Internship-NirApad9
+Strategic Student Program: Software Development Intern (Summer 2027, EDA HAV)-Siemens EDA (Siemens Digital Industries Software)
