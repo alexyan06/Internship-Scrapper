@@ -5843,3 +5843,6 @@ Intern, RTP Tech-The Clearing House
 (DoW SkillBridge), Specialist, Integration & Test Engineer-L3Harris Technologies
 High Performance Computing Post Bachelor Student-Los Alamos National Laboratory
 RFID Software Developer - Undergraduate Student-Los Alamos National Laboratory
+Strategic Student Program: Software Development Intern (Summer 2027, EDA)-Siemens EDA (Siemens Digital Industries Software)
+Strategic Student Program: Software & Quality Assurance Intern (Summer 2027, EBS)-Siemens EDA (Siemens Digital Industries Software)
+Summer 2027: GPU-Accelerated Design Analysis & Verification Intern-Synopsys Inc
