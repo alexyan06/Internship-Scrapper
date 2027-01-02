@@ -6240,3 +6240,5 @@ Strategic Student Program: Software Quality Assurance Intern (Summer 2027, EBS)-
 Spring Co-Op - Quality Assurance Engineer-Textron
 Software Development Intern-David McDavid Automotive Group
 2027 Summer College Internship: SAP IT Customer AMI & Technologies Intern-SMUD
+Engineering Intern-Boulder Connect
+Software Development Intern-Asbury Automotive Group
